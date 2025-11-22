@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.venv/
+
+# Compiled Python files
+__pycache__/
+*.pyc
+
+# IDE-specific files
+.idea/
+.vscode/
+*.swp
+
+# Data and configuration files
+*.env
+data/
+logs/
+
+# Test reports
+.pytest_cache/

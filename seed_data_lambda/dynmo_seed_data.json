@@ -1,0 +1,50 @@
+[
+  {
+    "index_name": "usa01",
+    "api_name": "search",
+    "resource_name": "product",
+    "page": 1,
+    "size": 2,
+    "base_url": "http://127.0.0.1:5000",
+    "active": true,
+    "created_at": "",
+    "updated_at": "",
+    "region": "us-west-1"
+  },
+  {
+    "index_name": "uk01",
+    "api_name": "search",
+    "resource_name": "product",
+    "page": 1,
+    "size": 2,
+    "base_url": "http://127.0.0.1:5000",
+    "active": true,
+    "created_at": "",
+    "updated_at": "",
+    "region": "s-west-1"
+  },
+  {
+    "index_name": "kor01",
+    "api_name": "search",
+    "resource_name": "product",
+    "page": 1,
+    "size": 2,
+    "base_url": "http://127.0.0.1:5000",
+    "active": true,
+    "created_at": "",
+    "updated_at": "",
+    "region": "ap-northeast-1"
+  },
+  {
+    "index_name": "ind01",
+    "api_name": "search",
+    "resource_name": "product",
+    "page": 1,
+    "size": 2,
+    "base_url": "http://127.0.0.1:5000",
+    "active": true,
+    "created_at": "",
+    "updated_at": "",
+    "region": "ap-south-1"
+  }
+]
